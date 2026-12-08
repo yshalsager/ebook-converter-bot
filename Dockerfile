@@ -2,7 +2,7 @@ FROM ghcr.io/yshalsager/calibre-with-kfx:20261106-143606@sha256:9091972117b5894f
 
 ARG PANDOC_VERSION=3.14
 
-COPY --from=python:3.15.2-slim-trixie@sha256:fd2aef5e0d8438208de9fe154ab5b331a2428fc0c9838d41611e611fd7a80d85 /usr/local/ /usr/local/
+COPY --from=python:3.15.2-slim-trixie@sha256:3c5426211a36454d7a58b31e306cfefaac2c63b016e9f1a067b652ec602a4d15 /usr/local/ /usr/local/
 COPY --from=ghcr.io/astral-sh/uv:latest@sha256:df4cae8f3a96d175e2e5f992e597550000edbe78fdc2594d5cd8de1a217f504c /uv /uvx /bin/
 USER root
 ENV PATH="/opt/venv/bin:$PATH" \
