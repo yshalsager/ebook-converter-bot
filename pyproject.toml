@@ -17,7 +17,7 @@ dependencies = [
     "alembic>=1.18.4",
     "fonttools>=4.63.0",
     "firecrawl-anydoc==0.2.5",
-    "ebook-rs==0.20.0",
+    "ebook-rs==0.21.0",
 ]
 
 [dependency-groups]
