@@ -14,6 +14,8 @@
 A bot that converts e-books to various formats, powered by [calibre](https://calibre-ebook.com/), [Pandoc](https://pandoc.org/), [Anydoc](https://github.com/firecrawl/anydoc), [Boko](https://github.com/zacharydenton/boko), and [kfxgen](https://github.com/jloutsch/kfxgen)!
 It currently supports 62 input formats and 31 output formats.
 
+**Used by 49k+ people, with 627k+ successful conversions.**
+
 You can start using it or adding it to your group [here on Telegram](https://t.me/ebook_converter_bot).
 
 ## About the code:
