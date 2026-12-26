@@ -134,7 +134,7 @@ requires-dist = [
     { name = "access-parser", specifier = "==0.0.6" },
     { name = "alembic", specifier = ">=1.18.4" },
     { name = "cryptg", specifier = ">=0.5.2" },
-    { name = "ebook-rs", specifier = "==0.22.0" },
+    { name = "ebook-rs", specifier = "==0.23.1" },
     { name = "firecrawl-anydoc", specifier = "==0.2.5" },
     { name = "fonttools", specifier = ">=4.63.0" },
     { name = "hachoir", specifier = ">=3.2.0" },
@@ -155,15 +155,15 @@ dev = [
 
 [[package]]
 name = "ebook-rs"
-version = "0.22.0"
+version = "0.23.1"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/70/32/1c2694596b9d0455de40029f3195625ae1f9f18a474d37f44e3da5badadc/ebook_rs-0.22.0.tar.gz", hash = "sha256:184aa04d160c22971e463772a12b5574046786ba2b702c8238fd8a0431274da1", size = 616091, upload-time = "2026-12-16T06:40:11.501Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/be/d1/28a732e09240efc4cdbbf525aef07a584a36d168687d978a6a38067b433d/ebook_rs-0.23.1.tar.gz", hash = "sha256:db68b22efb148b282df495847289d62045315755e61b3a02c0285b25a060bced", size = 619729, upload-time = "2026-12-21T15:22:32.819Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/31/8c/c2caef8e9aa45ea489c4901475a19e9712380c1daf9f42bd95b10064d950/ebook_rs-0.22.0-cp39-abi3-macosx_10_12_x86_64.whl", hash = "sha256:3a2c62ef725fc405192c9cc383f6cb8b6add6862fce3da50974ec2af979c615b", size = 4249427, upload-time = "2026-12-16T06:40:01.859Z" },
-    { url = "https://files.pythonhosted.org/packages/b7/28/d0a0d94d50a696b5f751c9014ae2a44ff65608e7efebb95438401b4203cb/ebook_rs-0.22.0-cp39-abi3-macosx_11_0_arm64.whl", hash = "sha256:ab8ff11ef7ae07cd24fedef4fefa865adee1266bb4b861bf85a6decdf19eec17", size = 3957366, upload-time = "2026-12-16T06:40:04.25Z" },
-    { url = "https://files.pythonhosted.org/packages/7a/f9/108001c5156002fbcd55914e4b750fac328443830121ad69a5039a057db9/ebook_rs-0.22.0-cp39-abi3-manylinux2014_aarch64.manylinux_2_17_aarch64.whl", hash = "sha256:feba932572ae7bf39a57fc3c9c738e2f0dd6b937413e150b45f45aa4a24c0500", size = 4119160, upload-time = "2026-12-16T06:40:06.081Z" },
-    { url = "https://files.pythonhosted.org/packages/33/25/87ac5c30d2c83e9fe03c163ee0408c7415cbf05f65197013070c2314d291/ebook_rs-0.22.0-cp39-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:917de1f3c8d593189740426d1c58a7bded0aa388ab01d566770d0c1c3ee6a8ec", size = 4377109, upload-time = "2026-12-16T06:40:07.99Z" },
-    { url = "https://files.pythonhosted.org/packages/23/2b/2793e5daf0c06c6e37dc54dd3a7e9b6b6391e9b06adfe9f82a560e352147/ebook_rs-0.22.0-cp39-abi3-win_amd64.whl", hash = "sha256:2c15322d8b3506d4dc65a9176839381dc5dfb9abe4ac35ad4c173e16c14c9ac7", size = 4477411, upload-time = "2026-12-16T06:40:09.815Z" },
+    { url = "https://files.pythonhosted.org/packages/78/f0/16de78ec0b2ec8a896942688e0862b9186f37d3229a19e1de0dbcd970bdc/ebook_rs-0.23.1-cp39-abi3-macosx_10_12_x86_64.whl", hash = "sha256:0abc6425a806cd7d6a04ffd6ca2df927714cda2a34aabbf1fc60e82180c70cf9", size = 4252786, upload-time = "2026-12-21T15:22:23.435Z" },
+    { url = "https://files.pythonhosted.org/packages/d2/99/c206780032402318a1fead555d6fda30c85164b4acbce4b81658bdced0ae/ebook_rs-0.23.1-cp39-abi3-macosx_11_0_arm64.whl", hash = "sha256:ce70bb33367980bf0147b482951d2c180643806af0ea8ee998cf2a966bd6995d", size = 3958791, upload-time = "2026-12-21T15:22:25.187Z" },
+    { url = "https://files.pythonhosted.org/packages/63/05/494b609f0a50d94ddd10469d22c43bff707a0a223eacdaeeb6a1d14341c9/ebook_rs-0.23.1-cp39-abi3-manylinux2014_aarch64.manylinux_2_17_aarch64.whl", hash = "sha256:57fd6f04302f2bcb8fb7ba2c15ca822a78951cb2bc185ae4cc7f3418a6289530", size = 4119685, upload-time = "2026-12-21T15:22:27.264Z" },
+    { url = "https://files.pythonhosted.org/packages/40/4e/3bf2aedfcc325b14c62349308232e6adc8ca15bf72b1204a12387267a89e/ebook_rs-0.23.1-cp39-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:8621559c04fb8a18562aa43c6aee7ce1dd2f863e7a808915d52cee083d0aed3c", size = 4378350, upload-time = "2026-12-21T15:22:29.032Z" },
+    { url = "https://files.pythonhosted.org/packages/10/d1/29d2d9530dbc0eee254bfb228b4a07d5aa4057ba1023129da881bb6ae8da/ebook_rs-0.23.1-cp39-abi3-win_amd64.whl", hash = "sha256:8aa36b3f2c0718cbef839e2cbe3dca825c54452c1ad52a77f4b8a85fae98f2c4", size = 4480446, upload-time = "2026-12-21T15:22:31.04Z" },
 ]
 
 [[package]]
